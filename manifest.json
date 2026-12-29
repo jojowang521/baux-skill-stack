@@ -171,6 +171,20 @@
       },
       "license": "独立使用许可尚未声明，待作者补充",
       "archiveSha256": "d79fc10e97bc5c8a60ca584b249a3acc35261ac7a526e373e8f7a59207c07d82"
+    },
+    {
+      "id": "baux-ppt",
+      "name": "BAUX PPT",
+      "version": "1.0.0",
+      "entry": "baux-ppt/SKILL.md",
+      "verification": {
+        "label": "双主题样稿已验证",
+        "scopeNote": "分别生成冰蓝玻璃和深蓝星轨两套 12 页样稿，已校验 PPTX 和离线 HTML 的页数、正文、备注及首尾标识与动效配置。不同放映软件的播放效果待验证。",
+        "date": "2026-12-29",
+        "level": "demo"
+      },
+      "license": "许可待补充",
+      "archiveSha256": "daab5985e8660c842d593b58f42e18c68b472643168041a3bff4252a32888a1c"
     }
   ],
   "repository": "https://github.com/jojowang521/baux-skill-stack",
@@ -227,6 +241,10 @@
     {
       "file": "baux-iteration-acceptance-0.3.1.zip",
       "sha256": "d79fc10e97bc5c8a60ca584b249a3acc35261ac7a526e373e8f7a59207c07d82"
+    },
+    {
+      "file": "baux-ppt-1.0.0.zip",
+      "sha256": "daab5985e8660c842d593b58f42e18c68b472643168041a3bff4252a32888a1c"
     }
   ]
 }
